@@ -1,0 +1,19 @@
+{
+  "id": "/organo/",
+  "name": "Órgano de tubos",
+  "short_name": "Órgano",
+  "description": "Órgano de tubos táctil para el móvil",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#36070f",
+  "theme_color": "#5c0f1f",
+  "icons": [
+    {"src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
